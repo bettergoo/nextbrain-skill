@@ -1,0 +1,5 @@
+.DS_Store
+
+# 本机配置不随仓库分发
+.nextbrain/
+config.local.json
