@@ -1,4 +1,6 @@
 .DS_Store
+__pycache__/
+*.pyc
 
 # 本机配置不随仓库分发
 .nextbrain/
