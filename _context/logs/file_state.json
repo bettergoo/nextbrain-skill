@@ -1,30 +1,30 @@
 {
   "SKILL.md": {
-    "sha256": "62b7e5f6a460f2e81ad6ac97204dd204384309c9197d9ea52d6b99c6bc484bf9",
-    "mtime": 1797777867.962244,
+    "sha256": "dcac6bf916394438fb68fa334e89b4070aa49b5cf8e9efad8481961501d1a50b",
+    "mtime": 1798282892.764065,
     "is_text": true,
     "snapshot_file": "55b84175e734bb08.snap",
-    "synced_at": "2026-12-26T17:23:37"
+    "synced_at": "2026-12-26T19:04:03"
   },
   "README.md": {
-    "sha256": "2e6f71f91c78b55fafb729b4cbbdbf90db9fd18e52160695bf9641d77e075407",
-    "mtime": 1797777867.9702334,
+    "sha256": "7ddda67f28b68b042d7fc2994180742aa6666a584b054651bfc8473ccfc9885a",
+    "mtime": 1798282892.7722151,
     "is_text": true,
     "snapshot_file": "8ec9a00bfd09b319.snap",
-    "synced_at": "2026-12-26T17:23:37"
+    "synced_at": "2026-12-26T19:04:03"
   },
   "scripts/capture.py": {
     "sha256": "f6ca7b3b4073a566eb8f47875f88dd1a2fc88b212a07bcf0a28982fa834d2890",
     "mtime": 1797777847.9143791,
     "is_text": true,
     "snapshot_file": "557c8b45cf9749bb.snap",
-    "synced_at": "2026-12-26T17:23:37"
+    "synced_at": "2026-12-26T19:04:03"
   },
   "evals/evals.json": {
-    "sha256": "b217e19145e83b52728576257a4a62c8855e88ff839a0e9cb36036f712d05f75",
-    "mtime": 1797777867.9809945,
+    "sha256": "386e105f1ab820fe4e40456df8a3a480e338dd4ef380ff143e3e950f634d685d",
+    "mtime": 1798282892.7782044,
     "is_text": true,
     "snapshot_file": "5339b9e2c24c5e08.snap",
-    "synced_at": "2026-12-26T17:23:37"
+    "synced_at": "2026-12-26T19:04:03"
   }
 }
