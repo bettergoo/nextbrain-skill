@@ -1,0 +1,1 @@
+{"cp": "CP-001", "timestamp": "2026-12-26T17:23:37", "summary": "建立 NextBrain 项目备忘，记录项目目标、当前阶段及首批产出物", "changes": ["补充项目背景与简报，明确随手记效率和图片录入体验优化方向", "登记 3 份权威文件和 1 份评测参考文件"], "synced_files": ["README.md", "SKILL.md", "scripts/capture.py", "evals/evals.json"]}
